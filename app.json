@@ -1,0 +1,57 @@
+{
+  "expo": {
+    "name": "Tekan",
+    "slug": "tekan-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#DC2626"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.tekan.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Tekan needs your location to share with emergency contacts and responders during an emergency.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "Tekan needs background location access to continuously share your position with emergency contacts during active emergencies.",
+        "NSMicrophoneUsageDescription": "Tekan records audio automatically during emergencies as evidence for safety.",
+        "NSCameraUsageDescription": "Tekan may need camera access for identity verification."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#DC2626"
+      },
+      "package": "com.tekan.app",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION",
+        "RECORD_AUDIO",
+        "SEND_SMS",
+        "VIBRATE",
+        "WAKE_LOCK"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#DC2626"
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow Tekan to use your location to share with emergency contacts and responders during emergencies."
+        }
+      ]
+    ]
+  }
+}
